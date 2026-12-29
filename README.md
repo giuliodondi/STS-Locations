@@ -8,6 +8,12 @@ Additions:
 - Easter Island custom terrain
 - Vandenberg / Lompoc custom terrain
 
+### Compatibility
+
+Works with either:
+- Real Solar System (RSS)
+- Sol, with `SystemScale = Real` (the `Quarter` and `Stock` scales are not supported)
+
 ---
 
 ### Screenshots
